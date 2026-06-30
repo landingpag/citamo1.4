@@ -1,0 +1,16 @@
+"use client";
+
+import { BookingPanel } from "@/components/booking-panel";
+import { useAgendaStore } from "@/lib/store";
+
+export const dynamic = 'force-dynamic';
+
+export default function ReservarPage() {
+  const store = useAgendaStore();
+
+  return (
+    <main>
+      <BookingPanel store={store} />
+    </main>
+  );
+}
